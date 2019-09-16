@@ -3,12 +3,15 @@ This wiki contains prerequisites and instructions for your Organization to onboa
 
 ## Prerequisites
 To start onboarding your organization to IBM Food Trust, you must meet the following prerequisites:
-<br/>
+<br>
 1. Your organization has a Trace Register account.
 2. Your Organization has joined Trace Register Full-Chain Traceability.
 3. You are a registered user assigned to Trace Register Full-Chain Traceability for your organization.
 
 ## Onboarding
+Depending on your role as Business User, Supply Chain Expert, or Data Integration Expert, you will complete the following tasks to onboard your Organization to Trace Register Full-Chain Traceability.
+<br>
+Prerequisite: All Full-Chain Trust Users must have a registered Trace Register account.
 
 ### Business User
 
