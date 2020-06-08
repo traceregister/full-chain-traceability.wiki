@@ -4,4 +4,4 @@
 
 ##### **ONBOARDING**<br>&nbsp; Onboarding Steps<br> &nbsp; Data Requirements<br> &nbsp; Data Types<br> &nbsp; Supplier Data
 
-##### **OpenAPI/SWAGGER**<br> &nbsp; Connector<br> &nbsp; Documentation
+##### **OpenAPI/SWAGGER**<br> &nbsp; Connector<br> &nbsp; Documentation<br><br>
