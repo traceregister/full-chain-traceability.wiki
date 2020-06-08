@@ -5,7 +5,7 @@ This wiki contains prerequisites and instructions for your Organization to onboa
 To start onboarding your organization to Trace Register Full-Chain Traceability, you must meet the following prerequisites:
 <br>
 1. Your organization has a Trace Register account.
-2. Your Organization has joined Trace Register Full-Chain Traceability.
+2. Your Organization has subscribed to Trace Register Full-Chain Traceability.
 3. You are a registered user assigned to Trace Register Full-Chain Traceability for your organization.
 
 ## Onboarding
