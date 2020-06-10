@@ -11,7 +11,7 @@ To start onboarding your organization to Trace Register Full-Chain Traceability,
 ## Onboarding
 Depending on your role as Business User, Supply Chain Expert, or Data Integration Expert, you will complete the following tasks to onboard your Organization to Trace Register Full-Chain Traceability.
 <br>
-Prerequisite: All Full-Chain Trust Users must have a registered Trace Register account.
+Prerequisite: All Full-Chain Traceability Users must have a registered Trace Register account.
 
 ### Business User
 
