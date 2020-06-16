@@ -8,10 +8,4 @@ To start implementation of Trace Register Full-Chain Traceability, you should fu
 2. Your Organization has subscribed to Trace Register Full-Chain Traceability.
 3. You are a registered user assigned to Trace Register Full-Chain Traceability for your organization.
 
-## Implementation
-There are a few data requirements to implement FCT. The following documentation and files will help you with this process.
-
-## OpenAPI / Swagger
-TRFCT API combines the power of Full-Chain Traceability and OpenAPI for interoperability with a vast number of systems. Here are some examples which extend FCT to OneDrive and SharePoint.
-
 
