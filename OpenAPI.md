@@ -4,8 +4,8 @@ To integrate with other systems that support OpenAPI, check out the TRFCT [Swagg
 ## Examples
 The following examples are for Microsoft Power Automate (formerly Microsoft Flow).
 
-### [SharePoint](https://www.traceregister.com/trfct-flow-sharepoint_20200609222448/)
-Download all attachments for a transaction and upload to Sharepoint.
+#### SharePoint
+* [Upload all attachments](https://www.traceregister.com/trfct-flow-sharepoint_20200609222448/) for a transaction
 
-### [OneDrive](https://www.traceregister.com/trfct-flow-onedrive_20200609222242/)
-Download all attachments for a transaction and upload to OneDrive.
+#### OneDrive
+* [Upload all attachments](https://www.traceregister.com/trfct-flow-onedrive_20200609222242/) for a transaction
