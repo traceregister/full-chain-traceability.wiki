@@ -2,7 +2,7 @@
 This wiki contains information for your organization to get started using Trace Register Full-Chain Traceability.
 
 ## Prerequisites
-To start implementation of Trace Register Full-Chain Traceability, you should fulfill the prerequisites below:<br>
+To start implementation of Trace Register Full-Chain Traceability, you should fulfill the prerequisites below:
 1. Your organization has a Trace Register account.
 2. Your Organization has subscribed to Trace Register Full-Chain Traceability.
 3. You are a registered user assigned to Trace Register Full-Chain Traceability for your organization.
