@@ -1,5 +1,5 @@
 # Welcome to the Trace Register Full-Chain Traceability Wiki!
-This wiki contains information for your organization to get started using Trace Register Full-Chain Traceability. If at any time you need more help, just click the Get Support link.
+This wiki contains information for your organization to get started using Trace Register Full-Chain Traceability.
 
 ## Prerequisites
 To start implementation of Trace Register Full-Chain Traceability, you should fulfill the prerequisites below:
