@@ -107,28 +107,28 @@ Supply Chain Entities (SCE) represents the location where the CTE took place.   
 * A GDST Compliant GLN
 * A GS1 Compliant GLN
 
-![](https://www.traceregister.com/wp-content/uploads/2020/06/tr5-implement_guide-11.png)
+![](https://www.traceregister.com/wp-content/uploads/2020/06/tr5-implement_guide-13.png)
 
 #### Certifications for SCEs
-![](https://www.traceregister.com/wp-content/uploads/2020/06/tr5-implement_guide-12.png)
+![](https://www.traceregister.com/wp-content/uploads/2020/06/tr5-implement_guide-14.png)
 
 For some CTEs information about actual contact that oversaw the event is required.   GDST recommends that a “generic” term is used in lieu of personal identifiable information.
 
-![](https://www.traceregister.com/wp-content/uploads/2020/06/tr5-implement_guide-13.png)
+![](https://www.traceregister.com/wp-content/uploads/2020/06/tr5-implement_guide-15.png)
 #### Supply Chain Entities | Manage
 If all your suppliers use a GDST compatible FCT system, then you only manage those SCE that you own.  However, it is common that processors manage the traceability data for vessels, landings, and farms.  For these SCE it is important to specify the owners of the SCEs, these owners will then appear as private trading parties within the TR5 system and your account will appear as the data owner for these SCEs.
 
 For vessels TR5 supports the following columns in a CSV file
 
-![](https://www.traceregister.com/wp-content/uploads/2020/06/tr5-implement_guide-14.png)
+![](https://www.traceregister.com/wp-content/uploads/2020/06/tr5-implement_guide-16.png)
 
 For a landing TR5 supports the following columns in a CSV file.
 
-![](https://www.traceregister.com/wp-content/uploads/2020/06/tr5-implement_guide-15.png)
+![](https://www.traceregister.com/wp-content/uploads/2020/06/tr5-implement_guide-17.png)
 
 For a farm TR5 supports the following columns in a CSV file.
 
-![](https://www.traceregister.com/wp-content/uploads/2020/06/tr5-implement_guide-16.png)
+![](https://www.traceregister.com/wp-content/uploads/2020/06/tr5-implement_guide-18.png)
 
 ## Processor Implementation
 ### Step 1 – Define How supplier CTE Data is recorded.
@@ -158,7 +158,7 @@ The identified Product Definitions and SCEs must be added to list defined in ste
 
 Example CSV File.
 
-![](https://www.traceregister.com/wp-content/uploads/2020/06/tr5-implement_guide-17.png)
+![](https://www.traceregister.com/wp-content/uploads/2020/06/tr5-implement_guide-19.png)
 
 #### Recording Farm Harvest at Processor
 This involves recording two CTEs:
@@ -177,14 +177,14 @@ The required product definitions will be managed by the processor account, and m
 The identified Product Definitions and SCEs must be added to list defined in steps 2 and 3.
 Example CSV File.
 
-![](https://www.traceregister.com/wp-content/uploads/2020/06/tr5-implement_guide-18.png)
+![](https://www.traceregister.com/wp-content/uploads/2020/06/tr5-implement_guide-20.png)
 
 After the CTE Data is recorded, the Product Instances (GTIN+Lot Number) will appear in the “Product On-Hand” section of TR5.  The Product Instances are now ready to be used as inputs to internally generated CTEs.
 
 ### Step 2 –List of Managed Product Definitions
 The following table is a list of Product Definitions managed by account.
 
-![](https://www.traceregister.com/wp-content/uploads/2020/06/tr5-implement_guide-19.png)
+![](https://www.traceregister.com/wp-content/uploads/2020/06/tr5-implement_guide-21.png)
 
 ### Step 3–List of Managed SCEs
 The following table is a list of SCEs managed by account.
