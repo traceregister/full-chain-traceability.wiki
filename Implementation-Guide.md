@@ -144,7 +144,53 @@ The supplier will supply 2 SCEs (Vessel and Dock), the processing plant will be 
 * Create the actual SCE data within the processors account.
 
 The required product definitions will be managed by the processor account, and monikers will be used by the supplier to provide a reference to these.
-•	Establish a list of Product Definition Monikers that the supplier is using to provide the data.
-•	Create the actual Product Definition data within the processors account.
+* Establish a list of Product Definition Monikers that the supplier is using to provide the data.
+* Create the actual Product Definition data within the processors account.
+
+The identified Product Definitions and SCEs must be added to list defined in steps 2 and 3.
+
+Example CSV File.
+
+[Table]
+
+#### Recording Farm Harvest at Processor
+This involves recording two CTEs:
+* The Farm Harvest Events
+* The Receive Event
+
+There are at a minimum 2 SCEs, the farm and the processing plant.  It involves one Product Definitions.
+The supplier will supply 1 SCE (Farm), the processing plant will be provided during the recording process.   The reference to the SCE is done using either a GLN or a SCE moniker.  The processor manages the actual data of the associated SCEs.
+* Establish a list of SCE Monikers that the supplier is using to provide the data.
+* Create the actual SCE data within the processors account.
+
+The required product definitions will be managed by the processor account, and monikers will be used by the supplier to provide a reference to these.
+* Establish a list of Product Definition Monikers that the supplier is using to provide the data.
+* Create the actual Product Definition data within the processors account.
+
 The identified Product Definitions and SCEs must be added to list defined in steps 2 and 3.
 Example CSV File.
+
+[Table]
+
+After the CTE Data is recorded, the Product Instances (GTIN+Lot Number) will appear in the “Product On-Hand” section of TR5.  The Product Instances are now ready to be used as inputs to internally generated CTEs.
+
+### Step 2 –List of Managed Product Definitions
+The following table is a list of Product Definitions managed by account.
+
+[Table]
+
+### Step 3–List of Managed SCEs
+The following table is a list of SCEs managed by account.
+
+### Step 4- Define Internal CTEs
+As a minimum a single Processing Event which connects the incoming Product Instance to the outgoing Product Instance.   This can be achieved by:
+* Record Processing Event using TR5 Mobile App
+* Record Processing Event in the TR5 Web App
+* Load CSV file of the Processing Event.
+
+### Step 5- Create Packing List
+The packing list is a list of Product Instances that make up a single shipment.   The packing list can be recorded using:
+* Scanning of barcodes using the TR5 Mobile App
+* Import packing list from ERP system
+* Load packing list from CSV file
+* Record the packing list in the TR5 Web Application.
