@@ -14,19 +14,23 @@ These events are exchanged between the trading parties using the GDST standard E
 ## Determine Necessary CTEs
 There are more than 20 different CTEs in a Full Chain Traceability system, however, not all of these are needed to solve the business problems.
 
-[Table]
+![](https://www.traceregister.com/wp-content/uploads/2020/06/tr5-implement_guide-01.png)
 
-[Table]
+Where CTEs commonly take place are shown below
 
-[Table]
+![](https://www.traceregister.com/wp-content/uploads/2020/06/tr5-implement_guide-02.png)
 
-[Table]
+![](https://www.traceregister.com/wp-content/uploads/2020/06/tr5-implement_guide-03.png)
+
+For each identified role that does not provide FCT data in GDST format, the following table must be completed.
+
+![](https://www.traceregister.com/wp-content/uploads/2020/06/tr5-implement_guide-04.png)
 ### Other System
 If company has identified the need to load data from “Other System” then this typically requires integration.   For identified “Other System” the following information must be identified.
 
-[Table]
+![](https://www.traceregister.com/wp-content/uploads/2020/06/tr5-implement_guide-05.png)
 
-[Table]
+![](https://www.traceregister.com/wp-content/uploads/2020/06/tr5-implement_guide-06.png)
 
 ## Master Data
 Master data is data that is relatively static.  The following are the Master Data required in the FCT system.
@@ -54,7 +58,7 @@ A private trading party is managed fully by the account.   The account defines:
 Note, each protocol requires specific configuration options.
 An account can create other master data (Product Definition and Supply Chain Entities) on behalf of the private trading party.  (See section on Supply Chain Entities for more information).
 
-[Table]
+![](https://www.traceregister.com/wp-content/uploads/2020/06/tr5-implement_guide-08.png)
 
 ### Product Definition
 To enable simple exchange of products and product information TR5 uses the GS1 Trade Item concept.  In-depth information can be found at this GS1-Link.   Each Product Definition is identified by it’s globally unique trade-item number, GTIN.   There are two formats of GTINs used in the system:
@@ -68,11 +72,14 @@ Product Definitions can have a hierarchical nature, what is inside the case and 
 > Many companies use “Item Codes” to manage their products in their ERP systems.   “Item Codes” are not globally unique and are therefore not exchanged in Full Chain Traceability.  The relationship between an Item Code and the GTIN is managed using the Products Catalog.
 
 Every Product Definition has one owner, referred to as the brand owner.   Given a GTIN, the Brand Owner can be determined by first locating the Company Prefix part of the GTIN and then looking up the owner of the Company Prefix.  
+
 A Product Definition for each CTE must be defined, see example below.
 
-[Table]
+![](https://www.traceregister.com/wp-content/uploads/2020/06/tr5-implement_guide-09.png)
 
-[Table]
+For each identified product definition, the following table must be completed.
+
+![](https://www.traceregister.com/wp-content/uploads/2020/06/tr5-implement_guide-10.png)
 
 #### My Product Definition
 My Product Definitions are those products that you are the brand owner and those Product Definitions that you are Data Owner.   There may be internal products (products that are not sold or bought) that are associated with CTEs, these product definitions must be defined.
@@ -81,7 +88,7 @@ Product Definitions can be defined several ways:
 * Load them from a CSV file
 
 TR5 supports importing Product Definitions from CSV files.   The following columns are supported:
-[Table]
+![](https://www.traceregister.com/wp-content/uploads/2020/06/tr5-implement_guide-11.png)
 
 TR5 also supports the “auto generation” of Product Definitions.   This feature is specifically useful for companies that have a large variation in Product Definitions based on:
 * Outer case
@@ -100,28 +107,28 @@ Supply Chain Entities (SCE) represents the location where the CTE took place.   
 * A GDST Compliant GLN
 * A GS1 Compliant GLN
 
-[Table]
+![](https://www.traceregister.com/wp-content/uploads/2020/06/tr5-implement_guide-11.png)
 
 #### Certifications for SCEs
-[Table]
+![](https://www.traceregister.com/wp-content/uploads/2020/06/tr5-implement_guide-12.png)
 
 For some CTEs information about actual contact that oversaw the event is required.   GDST recommends that a “generic” term is used in lieu of personal identifiable information.
 
-[Table]
+![](https://www.traceregister.com/wp-content/uploads/2020/06/tr5-implement_guide-13.png)
 #### Supply Chain Entities | Manage
 If all your suppliers use a GDST compatible FCT system, then you only manage those SCE that you own.  However, it is common that processors manage the traceability data for vessels, landings, and farms.  For these SCE it is important to specify the owners of the SCEs, these owners will then appear as private trading parties within the TR5 system and your account will appear as the data owner for these SCEs.
 
 For vessels TR5 supports the following columns in a CSV file
 
-[Table]
+![](https://www.traceregister.com/wp-content/uploads/2020/06/tr5-implement_guide-14.png)
 
 For a landing TR5 supports the following columns in a CSV file.
 
-[Table]
+![](https://www.traceregister.com/wp-content/uploads/2020/06/tr5-implement_guide-15.png)
 
 For a farm TR5 supports the following columns in a CSV file.
 
-[Table]
+![](https://www.traceregister.com/wp-content/uploads/2020/06/tr5-implement_guide-16.png)
 
 ## Processor Implementation
 ### Step 1 – Define How supplier CTE Data is recorded.
@@ -151,7 +158,7 @@ The identified Product Definitions and SCEs must be added to list defined in ste
 
 Example CSV File.
 
-[Table]
+![](https://www.traceregister.com/wp-content/uploads/2020/06/tr5-implement_guide-17.png)
 
 #### Recording Farm Harvest at Processor
 This involves recording two CTEs:
@@ -170,14 +177,14 @@ The required product definitions will be managed by the processor account, and m
 The identified Product Definitions and SCEs must be added to list defined in steps 2 and 3.
 Example CSV File.
 
-[Table]
+![](https://www.traceregister.com/wp-content/uploads/2020/06/tr5-implement_guide-18.png)
 
 After the CTE Data is recorded, the Product Instances (GTIN+Lot Number) will appear in the “Product On-Hand” section of TR5.  The Product Instances are now ready to be used as inputs to internally generated CTEs.
 
 ### Step 2 –List of Managed Product Definitions
 The following table is a list of Product Definitions managed by account.
 
-[Table]
+![](https://www.traceregister.com/wp-content/uploads/2020/06/tr5-implement_guide-19.png)
 
 ### Step 3–List of Managed SCEs
 The following table is a list of SCEs managed by account.
