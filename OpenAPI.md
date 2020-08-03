@@ -2,10 +2,12 @@
 To integrate with other systems that support OpenAPI, check out the TRFCT Swagger [User Interface](https://trainingv5.traceregister.com/TR5OpenAPI/swagger/index.html). Here you will be able to download the required JSON [definition file](https://trainingv5.traceregister.com/TR5OpenAPI/swagger/v5/swagger.json), view schemas, and test basic functionality.
 
 ## Examples
-The following examples are for Microsoft Power Automate (formerly Microsoft Flow).
+The following examples will help you get started.
 
-#### SharePoint
-* [Upload all attachments](https://www.traceregister.com/trfct-flow-sharepoint_20200609222448/) for a transaction
+#### Power Automate (formerly Microsoft Flow)
+* [Upload all attachments](https://www.traceregister.com/trfct-flow-sharepoint_20200609222448/) for a transaction to SharePoint.
+* [Upload all attachments](https://www.traceregister.com/trfct-flow-onedrive_20200609222242/) for a transaction to OneDrive.
 
-#### OneDrive
-* [Upload all attachments](https://www.traceregister.com/trfct-flow-onedrive_20200609222242/) for a transaction
+#### TRCTE XML
+* [Example TRCTE XML Schema](https://www.traceregister.com/trcte-xml-schemas/) 
+* [Sample Reference Data](https://www.traceregister.com/referencedata/) 
