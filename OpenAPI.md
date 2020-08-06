@@ -6,7 +6,7 @@ The following examples will help you get started.
 
 #### TRCTE XML
 * [Example TRCTE XML Schemas](https://github.com/traceregister/full-chain-traceability/wiki/TRCTE-XML-Schemas/) 
-* [Sample Reference Data](https://www.traceregister.com/referencedata/) 
+* [Reference Data](https://github.com/traceregister/full-chain-traceability/wiki/Reference-Data) 
 
 #### Power Automate (formerly Microsoft Flow)
 * [Upload all attachments](https://www.traceregister.com/trfct-flow-sharepoint_20200609222448/) for a transaction to SharePoint.
