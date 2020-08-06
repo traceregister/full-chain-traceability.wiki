@@ -1,4 +1,3 @@
-## TRCTE XML Schemas
     <FishingEvent>
         <ProductOwner></ProductOwner>
         <EventTime LocalTime=”” LocalTimeOffset=”” />
