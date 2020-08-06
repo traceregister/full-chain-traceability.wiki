@@ -1,0 +1,12 @@
+{|
+|-
+! Name !! Key !! Description
+|-
+| Bio-Hazard || DM_BH || Bio-Hazard
+|-
+| Drain || DM_DR || Drain
+|-
+| Recycled || DM_RC || Recycled
+|-
+| Waste Bin || DM_WB || Waste Bin
+|}
