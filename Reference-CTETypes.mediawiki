@@ -1,0 +1,58 @@
+{|
+|-
+! Name !! Key !! Group
+|-
+| Aggregate Event || AggregateEvent || Aggregation
+|-
+| Commingle Event || CommingleEvent || Transformation
+|-
+| Create Event || CreateEvent || Object
+|-
+| Deaggregate Event || DeaggregateEvent || Aggregation
+|-
+| Dispense Event || DispenseEvent || Object
+|-
+| Dispose Event || DisposeEvent || Object
+|-
+| FarmHarvest Event || FarmHarvestEvent || Transformation
+|-
+| FarmStock Event || FarmStockEvent || Object
+|-
+| Feed Event || FeedEvent || Object
+|-
+| Fishing Event || FishingEvent || Object
+|-
+| Freeze Event || FreezeEvent || Object
+|-
+| Hatching Event || HatchingEvent || Object
+|-
+| Inspection Event || InspectionEvent || Object
+|-
+| Master Lotted || MasterLotEvent || Transformation
+|-
+| Move To Event || MoveEvent || Object
+|-
+| Offload Event || OffloadEvent || Object
+|-
+| Packaging Event || PackagingEvent || Transformation
+|-
+| Processing Event || ProcessingEvent || Transformation
+|-
+| Receive Event || ReceiveEvent || Object
+|-
+| Sample Event || SampleEvent || Object
+|-
+| Ship Event || ShipEvent || Transaction
+|-
+| Stocking Event || StockingEvent || Object
+|-
+| Temperature Event || TemperatureEvent || Object
+|-
+| Transaction Event || TransactionEvent || Transaction
+|-
+| Transformation Event || TransformationEvent || Transformation
+|-
+| TransShipment Event || TransShipmentEvent || Object
+|-
+| Treatment Event || TreatmentEvent || Transformation
+|}
