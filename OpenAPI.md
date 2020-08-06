@@ -9,5 +9,5 @@ The following examples will help you get started.
 * [Upload all attachments](https://www.traceregister.com/trfct-flow-onedrive_20200609222242/) for a transaction to OneDrive.
 
 #### TRCTE XML
-* [Example TRCTE XML Schema](https://www.traceregister.com/trcte-xml-schemas/) 
+* [Example TRCTE XML Schema](https://github.com/traceregister/full-chain-traceability/wiki/TRCTE-XML-Schemas/) 
 * [Sample Reference Data](https://www.traceregister.com/referencedata/) 
