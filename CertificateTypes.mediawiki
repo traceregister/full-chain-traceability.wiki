@@ -1,0 +1,114 @@
+{|
+|- 
+! Name !! Key !! AssociatedWith
+|-
+| 3rd Party Certificate  ||  CERT001.Certs.TraceRegister.com  ||  SCE
+|-
+| Aggregators License  ||  urn:gdst:certType:aggregatorLicense  ||  SCE
+|-
+| ASC Farm  ||  ASCFarm.Certs.TraceRegister.com  ||  SCE
+|-
+| BAP Farm  ||  BAPFarm.Certs.TraceRegister.com  ||  SCE
+|-
+| BAP Feedmill  ||  BAPFeedMill.Certs.TraceRegister.com  ||  SCE
+|-
+| BAP Hatchery  ||  BAPHatchery.Certs.TraceRegister.com  ||  SCE
+|-
+| BAP Processor  ||  BAPProcessor.Certs.TraceRegister.com  ||  SCE
+|-
+| Blue Ocean Ranking  ||  BlueOceanRanking.Certs.TraceRegister.com  ||  SCE
+|-
+| BRC Certification  ||  BRCCertificaiton.Certs.TraceRegister.com  ||  TradeItem
+|-
+| Canadian Organic Shellfish certification  ||  CanadianOrganicShellfishcertification.Certs.TraceRegister.com  ||  SCE
+|-
+| Code Of Conduct  ||  CodeOfConduct.Certs.TraceRegister.com  ||  TradingPartner
+|-
+| Dolphin Safe Certificate  ||  DolphinSafeCertificate.Certs.TraceRegister.com  ||  SCE
+|-
+| Farm Certificate  ||  FarmCertificate.Certs.TraceRegister.com  ||  SCE
+|-
+| Farm Permit  ||  FarmPermit.Certs.TraceRegister.com  ||  SCE
+|-
+| FIP  ||  FIP.Certs.TraceRegister.com  ||  TradeItem
+|-
+| Friend of the Sea Certificate  ||  FriendoftheSeasustainableFisheries.Certs.TraceRegister.com  ||  TradeItem
+|-
+| Friend of the Sea Certificate  ||  FriendoftheSeasustainableFllet.Certs.TraceRegister.com  ||  SCE
+|-
+| Fishing Permit  ||  urn:gdst:certType:fishingAuth  ||  SCE
+|-
+| FishWise ranking  ||  FishWiseRanking.Certs.TraceRegister.com  ||  TradeItem
+|-
+| Fair Trade Certificate  ||  FairTradeCertificate.Certs.TraceRegister.com  ||  TradingPartner
+|-
+| Food Safety Certificate  ||  FoodSafetyCertification.Certs.TraceRegister.com  ||  SCE
+|-
+| Halal Certificate  ||  HalalCertificate.Certs.TraceRegister.com  ||  TradeItem
+|-
+| Human Welfare Policy  ||  urn:gdst:certType:humanPolicy  ||  SCE
+|-
+| GFSI Audit Report  ||  GFSIAuditReport.Certs.TraceRegister.com  ||  SCE
+|-
+| GFSI Audit Certiciate  ||  GFSIAuditCertificate.Certs.TraceRegister.com  ||  SCE
+|-
+| GSSI Certiciate  ||  GSSICerticiate.Certs.TraceRegister.com  ||  SCE
+|-
+| Global Gap Cert  ||  GlobalGapCert.Certs.TraceRegister.com  ||  SCE
+|-
+| Government Farm Certificate  ||  GovernmentFarmCertificate.Certs.TraceRegister.com  ||  SCE
+|-
+| HACCP Letter of Guarantee  ||  HACCPLetterGuarantee.Certs.TraceRegister.com  ||  SCE
+|-
+| HACCP Plan  ||  HACCPPlan.Certs.TraceRegister.com  ||  SCE
+|-
+| Harvest Certificate  ||  urn:gdst:certType:harvestCert  ||  SCE
+|-
+| Harvest Chain of Custody  ||  urn:gdst:certType:harvestCoC  ||  SCE
+|-
+| IFS International Featured Standards  ||  IFS.Certs.TraceRegister.com  ||  SCE
+|-
+| ISO 14001 Cert  ||  ISO14001Cert.Certs.TraceRegister.com  ||  SCE
+|-
+| Kosher Certificate  ||  KosherCertificate.Certs.TraceRegister.com  ||  TradeItem
+|-
+| Low Mercury Claim  ||  LowMercuryClaim.Certs.TraceRegister.com  ||  TradeItem
+|-
+| Landing Authorization  ||  urn:gdst:certType:landingAuth  ||  SCE
+|-
+| MBA Ranking  ||  MBARanking.Certs.TraceRegister.com  ||  TradeItem
+|-
+| MSC Cert  ||  MSCCert.Certs.TraceRegister.com  ||  TradeItem
+|-
+| MSC Facility Certifications  ||  MSCFacility.Certs.TraceRegister.com  ||  SCE
+|-
+| Naturland Organic Cert  ||  NaturlandOrganicCert.Certs.TraceRegister.com  ||  SCE
+|-
+| National Vessel Permit  ||  NationalVesselPermit.Certs.TraceRegister.com  ||  SCE
+|-
+| No Shark Finning Certificate  ||  NoSharkFinning.Certs.TraceRegister.com  ||  SCE
+|-
+| No Shark Gear Certificate  ||  NoSharkGear.Certs.TraceRegister.com  ||  SCE
+|-
+| Ocean Wise Ranking  ||  OceanWiseRanking.Certs.TraceRegister.com  ||  TradeItem
+|-
+| Processor Certificate  ||  ProcessorCertificate.Certs.TraceRegister.com  ||  SCE
+|-
+| Processor License  ||  urn:gdst:certType:processorLicense  ||  SCE
+|-
+| Proof of Insurance  ||  ProofOfInsurance.Certs.TraceRegister.com  ||  TradingPartner
+|-
+| Raised Without Antibiotics  ||  RaisedWithoutAntibiotics.Certs.TraceRegister.com  ||  TradeItem
+|-
+| Social Accountability Cert  ||  SocialAccountabilityCert.Certs.TraceRegister.com  ||  SCE
+|-
+| SQF 1000 Cert  ||  SQF1000Cert.Certs.TraceRegister.com  ||  SCE
+|-
+| SQF 2000 Cert  ||  SQF2000Cert.Certs.TraceRegister.com  ||  SCE
+|-
+| Sustainability Cert  ||  Sustainability.Certs.TraceRegister.com  ||  TradeItem
+|-
+| TransShipment Authorization  ||  urn:gdst:certType:transshipmentAuth  ||  SCE
+|-
+| WFM Responsibly Farmed  ||  WFMResponsiblyFarmed.Certs.wholefoodsmarket.com  ||  SCE
+|}
