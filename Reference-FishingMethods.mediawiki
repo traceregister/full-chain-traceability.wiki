@@ -1,0 +1,219 @@
+{|
+|-
+! Name !! Key !! NMFSF !! Description 
+|-
+| BUOY GEAR || urn:traceregister.com:FishingMethod:BuoyGear || UNC || BUOY GEAR 
+|-
+| BUTTERFLY TRAWL || urn:traceregister.com:FishingMethod:ButterflyTrawl || UNC || BUTTERFLY TRAWL 
+|-
+| CHUNKING || urn:traceregister.com:FishingMethod:Chunking || UNC || CHUNKING 
+|-
+| DIP NET || urn:traceregister.com:FishingMethod:DipNte || UNC || DIP NET 
+|-
+| DIVER || urn:traceregister.com:FishingMethod:Diver || UNC || DIVER 
+|-
+| DREDGES (unspecified) || urn:traceregister.com:FishingMethod:Dredge || UNC || DREDGES (unspecified) 
+|-
+| DREDGES (Boat dredges) || urn:traceregister.com:FishingMethod:DredgeBoat || UNC || DREDGES (Boat dredges) 
+|-
+| DREDGES (Hand dredges) || urn:traceregister.com:FishingMethod:DredgeHand || HAN || DREDGES (Hand dredges) 
+|-
+| DREDGES (Mechanized dredges) || urn:traceregister.com:FishingMethod:DredgeMech || UNC || DREDGES (Mechanized dredges) 
+|-
+| FALLING GEAR (Cast nets) || urn:traceregister.com:FishingMethod:FaillingGear.CastNet || UNC || FALLING GEAR (Cast nets) 
+|-
+| FALLING GEAR (Cover pots/Latern nets) || urn:traceregister.com:FishingMethod:FaillingGear.LaternNet || UNC || FALLING GEAR (Cover pots/Latern nets) 
+|-
+| FALLING GEAR || urn:traceregister.com:FishingMethod:FallingGear || UNC || FALLING GEAR 
+|-
+| FALLING GEAR (Not Specified) || urn:traceregister.com:FishingMethod:FallingGear.Unk || UNC || FALLING GEAR (Not Specified) 
+|-
+| GILLNETS and ENTANGLING NETS || urn:traceregister.com:FishingMethod:Gillnet || GIL || GILLNETS and ENTANGLING NETS 
+|-
+| GILLNETS and ENTANGLING NETS (gillnets (anchored) || urn:traceregister.com:FishingMethod:Gillnet.Anchor || GIL || GILLNETS and ENTANGLING NETS (gillnets (anchored) 
+|-
+| GILLNETS and ENTANGLING NETS (Driftnets) || urn:traceregister.com:FishingMethod:Gillnet.Drift || GIL || GILLNETS and ENTANGLING NETS (Driftnets) 
+|-
+| GILLNETS and ENTANGLING NETS (Encircling gillnets) || urn:traceregister.com:FishingMethod:Gillnet.Encircling || GIL || GILLNETS and ENTANGLING NETS (Encircling gillnets) 
+|-
+| GILLNETS and ENTANGLING NETS (Gillnets on stakes) || urn:traceregister.com:FishingMethod:Gillnet.Stake || GIL || GILLNETS and ENTANGLING NETS (Gillnets on stakes) 
+|-
+| GILLNETS and ENTANGLING NETS (tramme nets) || urn:traceregister.com:FishingMethod:Gillnet.Tramme || GIL || GILLNETS and ENTANGLING NETS (tramme nets) 
+|-
+| GILLNETS and ENTANGLING NETS (gillnets + trammel nets) || urn:traceregister.com:FishingMethod:Gillnet.Trammel || GIL || GILLNETS and ENTANGLING NETS (gillnets + trammel nets) 
+|-
+| HAND GATHERED || urn:traceregister.com:FishingMethod:Hand || HAN || HAND GATHERED 
+|-
+| GRAPPLING AND WOUNDING (Harpoons) || urn:traceregister.com:FishingMethod:Harpoon || HAR || GRAPPLING AND WOUNDING (Harpoons) 
+|-
+| HOOKES AND LINES || urn:traceregister.com:FishingMethod:HL || UNC || HOOKES AND LINES 
+|-
+| HOOKS AND LINES (Hooks and lines (circle hook)) || urn:traceregister.com:FishingMethod:HL.Circle || HAN || HOOKS AND LINES (Hooks and lines (circle hook)) 
+|-
+| HOOKS AND LINES (Deep-set) || urn:traceregister.com:FishingMethod:HL.Deep || UNC || HOOKS AND LINES (Deep-set) 
+|-
+| HOOKS AND LINES (Drifting longlines) || urn:traceregister.com:FishingMethod:HL.Drift || LL || HOOKS AND LINES (Drifting longlines) 
+|-
+| HOOKS AND LINES (Greenstick) || urn:traceregister.com:FishingMethod:HL.Green || UNC || HOOKS AND LINES (Greenstick) 
+|-
+| HOOKES AND LINES (Hand-operated pole-and-lines) || urn:traceregister.com:FishingMethod:HL.Hand || HAN || HOOKES AND LINES (Hand-operated pole-and-lines) 
+|-
+| HOOKS AND LINES (Jig) || urn:traceregister.com:FishingMethod:HL.Jig || UNC || HOOKS AND LINES (Jig) 
+|-
+| HOOKS AND LINES (Longlines (not specified)) || urn:traceregister.com:FishingMethod:HL.Long || LL || HOOKS AND LINES (Longlines (not specified)) 
+|-
+| HOOKS AND LINES (Hand/pole-lines (mechanical)) || urn:traceregister.com:FishingMethod:HL.Mech || PL || HOOKS AND LINES (Hand/pole-lines (mechanical)) 
+|-
+| HOOKS AND LINES (Hooks and lines (scalefish hook)) || urn:traceregister.com:FishingMethod:HL.Scale || UNC || HOOKS AND LINES (Hooks and lines (scalefish hook)) 
+|-
+| HOOKS AND LINES (Set longlines) || urn:traceregister.com:FishingMethod:HL.Set || LL || HOOKS AND LINES (Set longlines) 
+|-
+| HOOKS AND LINES (Set longlines(circle hook)) || urn:traceregister.com:FishingMethod:HL.SetCirle || LL || HOOKS AND LINES (Set longlines(circle hook)) 
+|-
+| HOOKS AND LINES (Shallow-set) || urn:traceregister.com:FishingMethod:HL.Shallow || UNC || HOOKS AND LINES (Shallow-set) 
+|-
+| HOOKS AND LINES (Trolling lines) || urn:traceregister.com:FishingMethod:HL.Trolling || TRO || HOOKS AND LINES (Trolling lines) 
+|-
+| HOOKS AND LINES (Trotline) || urn:traceregister.com:FishingMethod:HL.Trot || UNC || HOOKS AND LINES (Trotline) 
+|-
+| HOOKS AND LINES (Vertical Lines) || urn:traceregister.com:FishingMethod:HL.Vert || UNC || HOOKS AND LINES (Vertical Lines) 
+|-
+| LIFT NETS (Lift nets (not specified) || urn:traceregister.com:FishingMethod:LiftNet || UNC || LIFT NETS (Lift nets (not specified) 
+|-
+| LIFT NETS (Boat-operated lift nets) || urn:traceregister.com:FishingMethod:LiftNet.Boat || UNC || LIFT NETS (Boat-operated lift nets) 
+|-
+| LIFT NETS (Portable lift nets) || urn:traceregister.com:FishingMethod:LiftNet.Portable || UNC || LIFT NETS (Portable lift nets) 
+|-
+| LIFT NETS (Reefnets) || urn:traceregister.com:FishingMethod:LiftNet.Reef || UNC || LIFT NETS (Reefnets) 
+|-
+| LIFT NETS (Shore-operated stationary lift nets) || urn:traceregister.com:FishingMethod:LiftNet.Shore || UNC || LIFT NETS (Shore-operated stationary lift nets) 
+|-
+| LONG LINES || urn:traceregister.com:FishingMethod:LongLine || LL || LONG LINES 
+|-
+| HARVESTING MACHINES (Harvesting machines) || urn:traceregister.com:FishingMethod:Machine || UNC || HARVESTING MACHINES (Harvesting machines) 
+|-
+| HARVESTING MACHINES (Mechanized dredges) || urn:traceregister.com:FishingMethod:Machine.Mech || UNC || HARVESTING MACHINES (Mechanized dredges) 
+|-
+| HARVESTING MACHINES (Pumps) || urn:traceregister.com:FishingMethod:Machine.Pump || UNC || HARVESTING MACHINES (Pumps) 
+|-
+| MISCELLANEOUS GEAR (Miscellaneous gear) || urn:traceregister.com:FishingMethod:Misc || UNC || MISCELLANEOUS GEAR (Miscellaneous gear) 
+|-
+| MISCELLANEOUS GEAR (Drive-in Net) || urn:traceregister.com:FishingMethod:Misc.Din || UNC || MISCELLANEOUS GEAR (Drive-in Net) 
+|-
+| MISCELLANEOUS GEAR (Electric fishing) || urn:traceregister.com:FishingMethod:Misc.Electric || UNC || MISCELLANEOUS GEAR (Electric fishing) 
+|-
+| MISCELLANEOUS GEAR (Hand Implements) || urn:traceregister.com:FishingMethod:Misc.Hand || HAN || MISCELLANEOUS GEAR (Hand Implements) 
+|-
+| MISCELLANEOUS GEAR (Rake/Hand gathered) || urn:traceregister.com:FishingMethod:Misc.Rake || UNC || MISCELLANEOUS GEAR (Rake/Hand gathered) 
+|-
+| MISCELLANEOUS GEAR (Scissor nets) || urn:traceregister.com:FishingMethod:Misc.ScissorNet || UNC || MISCELLANEOUS GEAR (Scissor nets) 
+|-
+| MISCELLANEOUS GEAR (Scoopnet) || urn:traceregister.com:FishingMethod:Misc.ScoopNet || UNC || MISCELLANEOUS GEAR (Scoopnet) 
+|-
+| MISCELLANEOUS GEAR (small mesh gear) || urn:traceregister.com:FishingMethod:Misc.SmallMesh || UNC || MISCELLANEOUS GEAR (small mesh gear) 
+|-
+| MISCELLANEOUS GEAR (tackle) || urn:traceregister.com:FishingMethod:Misc.Tackle || UNC || MISCELLANEOUS GEAR (tackle) 
+|-
+| MULTIPLE METHODS || urn:traceregister.com:FishingMethod:Multiple || UNC || MULTIPLE METHODS 
+|-
+| PL - POLE AND LINE, HOOK AND LINE || urn:traceregister.com:FishingMethod:PoleLine || PL || PL - POLE AND LINE, HOOK AND LINE 
+|-
+| PURSE SEINE || urn:traceregister.com:FishingMethod:PureSeine || PS || PURSE SEINE 
+|-
+| PURSE SEINE (one boat operated) || urn:traceregister.com:FishingMethod:PureSeine.1Boat || PS || PURSE SEINE (one boat operated) 
+|-
+| PURSE SEINE (two boat operated) || urn:traceregister.com:FishingMethod:PureSeine.2Boats || PSD || PURSE SEINE (two boat operated) 
+|-
+| PURSE SEINE (Dolphin set purse seine) || urn:traceregister.com:FishingMethod:PureSeine.Dolphin || PS || PURSE SEINE (Dolphin set purse seine) 
+|-
+| PURSE SEINE (Floating object or FAD) || urn:traceregister.com:FishingMethod:PureSeine.FAD || PS || PURSE SEINE (Floating object or FAD) 
+|-
+| MISCELLANEOUS GEAR (Pushnets) || urn:traceregister.com:FishingMethod:Pushnet || UNC || MISCELLANEOUS GEAR (Pushnets) 
+|-
+| MISCELLANEOUS GEAR (Pushed butterfly net) || urn:traceregister.com:FishingMethod:Pushnet.Butterfly || UNC || MISCELLANEOUS GEAR (Pushed butterfly net) 
+|-
+| MISCELLANEOUS GEAR (Pushed skimmer net) || urn:traceregister.com:FishingMethod:Pushnet.Skimmer || UNC || MISCELLANEOUS GEAR (Pushed skimmer net) 
+|-
+| RECREATIONAL FISHING GEAR || urn:traceregister.com:FishingMethod:Recreationl || SPO || RECREATIONAL FISHING GEAR 
+|-
+| REEF NET || urn:traceregister.com:FishingMethod:ReefNet || UNC || REEF NET 
+|-
+| ROPE GROWN || urn:traceregister.com:FishingMethod:RopeGrown || UNC || ROPE GROWN 
+|-
+| SEINE NETS (not specified) || urn:traceregister.com:FishingMethod:SeineNets || UNC || SEINE NETS (not specified) 
+|-
+| SEINE NETS (Beach seines) || urn:traceregister.com:FishingMethod:SeineNets.Beach || HS || SEINE NETS (Beach seines) 
+|-
+| SEINE NETS (Boat or vessel seines) || urn:traceregister.com:FishingMethod:SeineNets.Boat || UNC || SEINE NETS (Boat or vessel seines) 
+|-
+| SEINE NETS (Boat seines - Danish seines) || urn:traceregister.com:FishingMethod:SeineNets.Danish || UNC || SEINE NETS (Boat seines - Danish seines) 
+|-
+| SEINE NETS (Boat seines - pair seines) || urn:traceregister.com:FishingMethod:SeineNets.Pair || UNC || SEINE NETS (Boat seines - pair seines) 
+|-
+| SEINE NETS (Boat seines - Scottish seines) || urn:traceregister.com:FishingMethod:SeineNets.Scottish || UNC || SEINE NETS (Boat seines - Scottish seines) 
+|-
+| SEINE NETS (Suripera) || urn:traceregister.com:FishingMethod:SeineNets.Suripera || UNC || SEINE NETS (Suripera) 
+|-
+| SKIMMER TRAWL || urn:traceregister.com:FishingMethod:SkimmerTrawl || TRW || SKIMMER TRAWL 
+|-
+| SURROUNDING NETS (Unspecified) || urn:traceregister.com:FishingMethod:SurroundingNets || UNC || SURROUNDING NETS (Unspecified) 
+|-
+| SURROUNDING NETS (Without purse lines (lampara)) || urn:traceregister.com:FishingMethod:SurroundingNets.Lampara || UNC || SURROUNDING NETS (Without purse lines (lampara)) 
+|-
+| SURROUNDING NETS (PURSE SEINES) || urn:traceregister.com:FishingMethod:SurroundingNets.PurseSeines || UNC || SURROUNDING NETS (PURSE SEINES) 
+|-
+| SURROUNDING NETS (Ring nets) || urn:traceregister.com:FishingMethod:SurroundingNets.Ring || UNC || SURROUNDING NETS (Ring nets) 
+|-
+| TRAPS (Traps (not specified) || urn:traceregister.com:FishingMethod:Traps || TRA || TRAPS (Traps (not specified) 
+|-
+| TRAPS (Aerial traps) || urn:traceregister.com:FishingMethod:Traps.Aerial || TRA || TRAPS (Aerial traps) 
+|-
+| TRAPS (Crab rings) || urn:traceregister.com:FishingMethod:Traps.CragRing || TRA || TRAPS (Crab rings) 
+|-
+| TRAPS (Barriers, fences, weirs, etc) || urn:traceregister.com:FishingMethod:Traps.Fence || TRA || TRAPS (Barriers, fences, weirs, etc) 
+|-
+| TRAPS (Fyke nets) || urn:traceregister.com:FishingMethod:Traps.Fyke || TRA || TRAPS (Fyke nets) 
+|-
+| TRAPS (Pots) || urn:traceregister.com:FishingMethod:Traps.Pots || TRA || TRAPS (Pots) 
+|-
+| TRAPS (Stationary uncovered pound nets) || urn:traceregister.com:FishingMethod:Traps.Stationary || TRA || TRAPS (Stationary uncovered pound nets) 
+|-
+| TRAPS (Stow nets) || urn:traceregister.com:FishingMethod:Traps.Stow || TRA || TRAPS (Stow nets) 
+|-
+| TRAWLS (not specified) || urn:traceregister.com:FishingMethod:Trawl || TRW || TRAWLS (not specified) 
+|-
+| TRAWLS (Bottom trawls - (not specified) || urn:traceregister.com:FishingMethod:Trawl.Bottom || TRW || TRAWLS (Bottom trawls - (not specified) 
+|-
+| TRAWLS (Bottom trawls - beam trawls) || urn:traceregister.com:FishingMethod:Trawl.Bottom.Beam || TRW || TRAWLS (Bottom trawls - beam trawls) 
+|-
+| TRAWLS (Bottom trawls - Large mesh bottom trawl) || urn:traceregister.com:FishingMethod:Trawl.Bottom.LargeMesh || TRW || TRAWLS (Bottom trawls - Large mesh bottom trawl) 
+|-
+| TRAWLS (Bottom trawls - Magdalena Artisanal bottom trawl) || urn:traceregister.com:FishingMethod:Trawl.Bottom.Magdalena || TRW || TRAWLS (Bottom trawls - Magdalena Artisanal bottom trawl) 
+|-
+| TRAWLS (Bottom trawls - nephrops trawls) || urn:traceregister.com:FishingMethod:Trawl.Bottom.Nephrops || TRW || TRAWLS (Bottom trawls - nephrops trawls) 
+|-
+| TRAWLS (Bottom trawls - otter trawls) || urn:traceregister.com:FishingMethod:Trawl.Bottom.Otter || TRW || TRAWLS (Bottom trawls - otter trawls) 
+|-
+| TRAWLS (Bottom trawls - pair trawls) || urn:traceregister.com:FishingMethod:Trawl.Bottom.Pair || PTM || TRAWLS (Bottom trawls - pair trawls) 
+|-
+| TRAWLS (Bottom trawls - shrimp trawls) || urn:traceregister.com:FishingMethod:Trawl.Bottom.Shrimp || TRW || TRAWLS (Bottom trawls - shrimp trawls) 
+|-
+| TRAWLS (Bottom trawls - shrimp trawls with TED) || urn:traceregister.com:FishingMethod:Trawl.Bottom.Shrimp.Ted || TRW || TRAWLS (Bottom trawls - shrimp trawls with TED) 
+|-
+| TRAWLS (Bottom trawls - Small mesh bottom trawl) || urn:traceregister.com:FishingMethod:Trawl.Bottom.SmallMesh || TRW || TRAWLS (Bottom trawls - Small mesh bottom trawl) 
+|-
+| TRAWLS (Midwater trawls - midwater trawls) || urn:traceregister.com:FishingMethod:Trawl.Midwater || MWT || TRAWLS (Midwater trawls - midwater trawls) 
+|-
+| TRAWLS (Midwater trawls - otter trawls) || urn:traceregister.com:FishingMethod:Trawl.Midwater.Other || MWT || TRAWLS (Midwater trawls - otter trawls) 
+|-
+| TRAWLS (Midwater trawls - pair trawls) || urn:traceregister.com:FishingMethod:Trawl.Midwater.Pair || MWT || TRAWLS (Midwater trawls - pair trawls) 
+|-
+| TRAWLS (Midwater trawls - shrimp trawls) || urn:traceregister.com:FishingMethod:Trawl.Midwater.Shrimp || MWT || TRAWLS (Midwater trawls - shrimp trawls) 
+|-
+| TRAWLS (Pair trawls (not specified) || urn:traceregister.com:FishingMethod:Trawl.Pair || PTM || TRAWLS (Pair trawls (not specified) 
+|-
+| TRAWLS (Otter twin trawls) || urn:traceregister.com:FishingMethod:Trawl.Twin || PTM || TRAWLS (Otter twin trawls) 
+|-
+| GEAR NOT KNOWN OR NOT SPECIFIED || urn:traceregister.com:FishingMethod:Unknown || UNC || GEAR NOT KNOWN OR NOT SPECIFIED 
+
+|}
