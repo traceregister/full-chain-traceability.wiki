@@ -1,8 +1,6 @@
-{| class="wikitable"
+{|
 |- 
-! Name
-! Key
-! AssociatedWith
+! Name !! Key !! AssociatedWith
 |-
 | 3rd Party Certificate  ||  CERT001.Attachments.TraceRegister.com  ||  Certificate
 |-
