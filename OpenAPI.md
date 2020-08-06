@@ -4,10 +4,10 @@ To integrate with other systems that support OpenAPI, check out the TRFCT Swagge
 ## Examples
 The following examples will help you get started.
 
-#### Power Automate (formerly Microsoft Flow)
-* [Upload all attachments](https://www.traceregister.com/trfct-flow-sharepoint_20200609222448/) for a transaction to SharePoint.
-* [Upload all attachments](https://www.traceregister.com/trfct-flow-onedrive_20200609222242/) for a transaction to OneDrive.
-
 #### TRCTE XML
 * [Example TRCTE XML Schemas](https://github.com/traceregister/full-chain-traceability/wiki/TRCTE-XML-Schemas/) 
 * [Sample Reference Data](https://www.traceregister.com/referencedata/) 
+
+#### Power Automate (formerly Microsoft Flow)
+* [Upload all attachments](https://www.traceregister.com/trfct-flow-sharepoint_20200609222448/) for a transaction to SharePoint.
+* [Upload all attachments](https://www.traceregister.com/trfct-flow-onedrive_20200609222242/) for a transaction to OneDrive.
