@@ -1,0 +1,12 @@
+{|
+|-
+! Name !! Key
+|-
+| General || General.ContactType.TraceRegister.com
+|-
+| Manager || Manager.ContactType.TraceRegister.com
+|-
+| Primary || Primary.ContactType.TraceRegister.com
+|-
+| Receiver || Receiver.ContactType.TraceRegister.com
+|}
