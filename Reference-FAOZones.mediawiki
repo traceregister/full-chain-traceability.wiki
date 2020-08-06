@@ -1,0 +1,59 @@
+{|
+|-
+! FAO !! Key !! Area !! Description
+|-
+| 01 || FAO 01 || Area 01 || Africa, Inland Waters
+|-
+| 02 || FAO 02 || Area 02 || America, North, Inland Waters
+|-
+| 03 || FAO 03 || Area 03 || America, South, Inland Waters
+|-
+| 04 || FAO 04 || Area 04 || Asia, Inland Waters
+|-
+| 05 || FAO 05 || Area 05 || Europe, Inland Waters
+|-
+| 06 || FAO 06 || Area 06 || Oceania, Inland Waters
+|-
+| 07 || FAO 07 || Area 07 || Former USSR area, Inland Waters
+|-
+| 08 || FAO 08 || Area 08 || Antarctica, Inland Waters
+|-
+| 18 || FAO 18 || Area 18 || Arctic Sea
+|-
+| 21 || FAO 21 || Area 21 || Atlantic, Northwest
+|-
+| 27 || FAO 27 || Area 27 || Atlantic, Northeast
+|-
+| 31 || FAO 31 || Area 31 || Atlantic, Western Central
+|-
+| 34 || FAO 34 || Area 34 || Atlantic, Eastern Central
+|-
+| 37 || FAO 37 || Area 37 || Mediterranean and Black Sea
+|-
+| 41 || FAO 41 || Area 41 || Atlantic, Southwest
+|-
+| 47 || FAO 47 || Area 47 || Atlantic, Southeast
+|-
+| 48 || FAO 48 || Area 48 || Atlantic, Antarctic
+|-
+| 51 || FAO 51 || Area 51 || Indian Ocean, Western
+|-
+| 57 || FAO 57 || Area 57 || Indian Ocean, Eastern
+|-
+| 58 || FAO 58 || Area 58 || Indian Ocean, Antarctic and Southern
+|-
+| 61 || FAO 61 || Area 61 || Pacific, Northwest
+|-
+| 67 || FAO 67 || Area 67 || Pacific, Northeast
+|-
+| 71 || FAO 71 || Area 71 || Pacific, Western Central
+|-
+| 77 || FAO 77 || Area 77 || Pacific, Eastern Central
+|-
+| 81 || FAO 81 || Area 81 || Pacific, Southwest
+|-
+| 87 || FAO 87 || Area 87 || Pacific, Southeast
+|-
+| 88 || FAO 88 || Area 88 || Pacific, Antarctic
+
+|}
