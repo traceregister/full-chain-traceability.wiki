@@ -1,7 +1,7 @@
 #### Please view the following pages or download the following [excel file](https://www.traceregister.com/referencedata/) to view sample reference data.
 
 * [AttachmentTypes](https://github.com/traceregister/full-chain-traceability/wiki/Reference-AttachmentTypes)
-* Certificate Types
+* [CertificateTypes](https://github.com/traceregister/full-chain-traceability/wiki/Reference-CertificateTypes)
 * ColorMethods
 * ContactTypes
 * Countries
