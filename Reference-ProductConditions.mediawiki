@@ -1,0 +1,38 @@
+{|
+|-
+!Name!!Key
+|-
+|Block Frozen||BlockFrozen.ProductConditon.TraceRegister.com
+|-
+|Dried||Dried.ProductConditon.TraceRegister.com
+|-
+|Dried and Salted||DriedandSalted.ProductConditon.TraceRegister.com
+|-
+|Fresh||Fresh.ProductConditon.TraceRegister.com
+|-
+|Frozen||Frozen.ProductConditon.TraceRegister.com
+|-
+|IQF||IQF.ProductConditon.TraceRegister.com
+|-
+|Live||Live.ProductConditon.TraceRegister.com
+|-
+|Powder||Powder.ProductConditon.TraceRegister.com
+|-
+|Refreshed||Refreshed.ProductConditon.TraceRegister.com
+|-
+|Salted||Salted.ProductConditon.TraceRegister.com
+|-
+|Salted Frozen||SaltedFrozen.ProductConditon.TraceRegister.com
+|-
+|Shatter Pack Frozen||ShatterPackFrozen.ProductConditon.TraceRegister.com
+|-
+|Shelf Stable||ShelfStable.ProductConditon.TraceRegister.com
+|-
+|Smoked||Smoked.ProductConditon.TraceRegister.com
+|-
+|Smoked Chilled||SmokedChilled.ProductConditon.TraceRegister.com
+|-
+|Smoked Frozen||SmokedFrozen.ProductConditon.TraceRegister.com
+|-
+|Super Frozen||SuperFrozen.ProductConditon.TraceRegister.com
+|}
