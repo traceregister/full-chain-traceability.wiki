@@ -1,0 +1,100 @@
+{|
+|-
+!Name!!UNCode!!2Abbreviation
+|-
+|barrel (US) ||BLL||bll
+|-
+|Celcius||CEL||C°
+|-
+|Centimeter||CMT||cm
+|-
+|Cubic cm||CMQ||cm3
+|-
+|Cubic Foot||FTQ||ft3
+|-
+|Cubic Inch||INQ||in3
+|-
+|Cubic Meter||MTQ||m3
+|-
+|Cubic Yard||YRQ||yards3
+|-
+|Cup||CU||c
+|-
+|Days||DAY||days
+|-
+|Each||EA||ea
+|-
+|Fahrenheit||FAH||F°
+|-
+|Feet||FOT||ft
+|-
+|Grams||GTM||g
+|-
+|grams/L||GL||g/L
+|-
+|Hours||HUR||hrs
+|-
+|Inches||INH||in
+|-
+|Kilograms||KGM||kg
+|-
+|Kilometers||KMT||km
+|-
+|Liters||LTR||L
+|-
+|Meters||MTR||m
+|-
+|Metric Ton||TNE||mt
+|-
+|Milligram||MGM||mg
+|-
+|Millimeter||MMT||mm
+|-
+|Milliseconds||C26||ms
+|-
+|Minutes||MIN||min
+|-
+|Molarity||C34||moles
+|-
+|Months||MON||months
+|-
+|Ounce||OZ||oz
+|-
+|Ounce Fluid||OZA||floz
+|-
+|Pint||PT||pt
+|-
+|Pounds||LBR||lb
+|-
+|Quart||QT||qt
+|-
+|Seconds||SEC||s
+|-
+|Square Centimeter ||CMK||cm2
+|-
+|Square Foot||FTK||ft2
+|-
+|Square Inch ||INK||in2
+|-
+|Square Meter||MTK||m2
+|-
+|Square Millimeter||MMK||mm2
+|-
+|Square Yard||YDK||yard2
+|-
+|Troy Ounce||APZ||toz
+|-
+|UK Gallons||GLI||ukga
+|-
+|UK Ton||LTN||ukt
+|-
+|US Gallons||GLL||usga
+|-
+|US Ton||STN||ust
+|-
+|Weeks||WEE||wks
+|-
+|Yards||YRD||yards
+|-
+|Years||ANN||years
+|}
