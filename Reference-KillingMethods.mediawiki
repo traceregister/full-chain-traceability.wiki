@@ -1,0 +1,36 @@
+{|
+|-
+!Name!!Key!!Description
+|-
+|Anesthesia||urn:traceregister.com:KillingMethod:Anesthesia||Anesthesia
+|-
+|Asphyxia||urn:traceregister.com:KillingMethod:Asphyxia||Asphyxia
+|-
+|Bleeding||urn:traceregister.com:KillingMethod:Bleeding||Bleeding
+|-
+|Boiling||urn:traceregister.com:KillingMethod:Boiling||Boiling
+|-
+|Captive Bolt||urn:traceregister.com:KillingMethod:CaptiveBolt||Captive Bolt
+|-
+|Carbon Dioxide||urn:traceregister.com:KillingMethod:CarbonDioxide||Carbon Dioxide
+|-
+|Carbon Monoxide||urn:traceregister.com:KillingMethod:CarbonMonoxide||Carbon Monoxide
+|-
+|Chilling||urn:traceregister.com:KillingMethod:Chilling||Chilling
+|-
+|Electrical Stunning||urn:traceregister.com:KillingMethod:ElectricalStunning||Electrical Stunning
+|-
+|Evisceration||urn:traceregister.com:KillingMethod:Evisceration||Evisceration
+|-
+|High Pressure||urn:traceregister.com:KillingMethod:HighPressure||High Pressure
+|-
+|Ike-Jime||urn:traceregister.com:KillingMethod:IkeJime||Ike-Jime
+|-
+|Osmotic Shock||urn:traceregister.com:KillingMethod:OsmoticShock||Osmotic Shock
+|-
+|Other Manual Techniques||urn:traceregister.com:KillingMethod:Other||Other Manual Techniques
+|-
+|Percussive Stunning||urn:traceregister.com:KillingMethod:PercussiveStunning||Percussive Stunning
+|-
+|Spiking||urn:traceregister.com:KillingMethod:Spiking||Spiking
+|}
