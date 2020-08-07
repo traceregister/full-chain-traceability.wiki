@@ -1,0 +1,10 @@
+{|
+|-
+!Name!!Key!!Description
+|-
+|Pre-Harvest Inspection||PreHarvest.InspectionType.TraceRegister.com||Pre-Harvest Inspection
+|-
+|Processing Inspection||Processing.InspectionType.TraceRegister.com||Processing Inspection
+|-
+|Reception Inspection||Reception.InspectionType.TraceRegister.com||Reception Inspection
+|}
