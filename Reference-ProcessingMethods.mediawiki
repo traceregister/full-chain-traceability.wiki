@@ -1,0 +1,8 @@
+{|
+|-
+!Name!!Key!!Description
+|-
+|Cleaning||urn:traceregister.com:ProcessingMethod:Cleaning||Cleaning
+|-
+|General||urn:traceregister.com:ProcessingMethod:General||General
+|}
