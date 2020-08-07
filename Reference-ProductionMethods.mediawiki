@@ -1,0 +1,12 @@
+{|
+|-
+!Name!!Key
+|-
+|Farmed||gs1:GrowingMethodCode-FARM_RAISED
+|-
+|Wild||gs1:GrowingMethodCode-WILD
+|-
+|Wild to Farmed||tr1:pm_wild_to_farmed
+|-
+|Processed||tr1:processed
+|}
