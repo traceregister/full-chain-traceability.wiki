@@ -1,0 +1,276 @@
+{|
+|-
+!Name!!Key!!Description
+|-
+|Bar Bite||pf_BB||Bar Bite
+|-
+|Block||pf_block||Block
+|-
+|Bone-in||pf_bone_in||Bone-in
+|-
+|Boneless||pf_boneless||Boneless
+|-
+|Breaded||pf_breaded||Breaded
+|-
+|Butterflied||pf_buerrflied||Butterflied
+|-
+|Bullets||pf_bullet||Bullets
+|-
+|Candy||pf_candy||Candy
+|-
+|Canned||pf_canned||Canned
+|-
+|Caviar||pf_caviar||Caviar
+|-
+|Cheeks||pf_cheeks||Cheeks
+|-
+|Chunks||pf_chunkgs||Chunks
+|-
+|Claws||pf_claws||Claws
+|-
+|Claws and Arms (scored)||pf_claws_arms||Claws and Arms (scored)
+|-
+|Claws (scored)||pf_claws_scored||Claws (scored)
+|-
+|Clusters||pf_clusters||Clusters
+|-
+|Cocktail Claws Collars||pf_cocktail||Cocktail Claws Collars
+|-
+|Cooked||pf_cooked||Cooked
+|-
+|Cooked & Peeled||pf_cooked_peeled||Cooked & Peeled
+|-
+|Cubes||pf_cubes||Cubes
+|-
+|Fillet||pf_fillet||Fillet
+|-
+|Fillet (C-trim)||pf_fillet_c||Fillet (C-trim)
+|-
+|Fillet (cold smoked)||pf_fillet_cs||Fillet (cold smoked)
+|-
+|Fillet (D-trim)||pf_fillet_d||Fillet (D-trim)
+|-
+|Fillet (E-trim)||pf_fillet_e||Fillet (E-trim)
+|-
+|Fillet (hot smoked)||pf_fillet_hs||Fillet (hot smoked)
+|-
+|Fillet (skinless, bone-in)||pf_fillet_sl_bo||Fillet (skinless, bone-in)
+|-
+|Fillet (skinless, boneless)||pf_fillet_sl_bo||Fillet (skinless, boneless)
+|-
+|Fillet (skin-on, bone-in)||pf_fillet_so_bi||Fillet (skin-on, bone-in)
+|-
+|Fillet (skin-on, boneless)||pf_fillet_so_bo||Fillet (skin-on, boneless)
+|-
+|Fillets||pf_fillets||Fillets
+|-
+|Fletches||pf_fletches||Fletches
+|-
+|Fletches (skinless)||pf_fletches_sl||Fletches (skinless)
+|-
+|Fletches (skin-on)||pf_fletches_so||Fletches (skin-on)
+|-
+|G&G||pf_gg||G&G
+|-
+|Ground||pf_ground||Ground
+|-
+|Half Shell||pf_half_shell||Half Shell
+|-
+|Headless||pf_headless||Headless
+|-
+|H&G||pf_hg||H&G
+|-
+|H&G (CBO)||pf_hg_cbo||H&G (CBO)
+|-
+|H&G (J-cut)||pf_hg_j||H&G (J-cut)
+|-
+|H&G (Tail-off)||pf_hg_to||H&G (Tail-off)
+|-
+|HILSO||pf_hilso||HILSO
+|-
+|Head-on||pf_ho||Head-on
+|-
+|Head-on G&G||pf_ho_gg||Head-on G&G
+|-
+|Jar (with olive oil)||pf_jar_olive||Jar (with olive oil)
+|-
+|Legs & Claws||pf_legs||Legs & Claws
+|-
+|Livers||pf_livers||Livers
+|-
+|Loin (Center Cut)||pf_loin_cc||Loin (Center Cut)
+|-
+|Loin Chunks (skin-on)||pf_loin_csko||Loin Chunks (skin-on)
+|-
+|Loins||pf_loins||Loins
+|-
+|Loins (center cut)||pf_loins_cc||Loins (center cut)
+|-
+|Loins (cold-smoked)||pf_loins_cs||Loins (cold-smoked)
+|-
+|Loins (IVP)||pf_loins_ivp||Loins (IVP)
+|-
+|Loins (skin-on)||pf_loins_sk||Loins (skin-on)
+|-
+|Loins Chunks (skin-on)||pf_loins_sk||Loins Chunks (skin-on)
+|-
+|Loins (skinless)||pf_loins_so||Loins (skinless)
+|-
+|Loins (skinless, bloodline-out)||pf_loins_so_bo||Loins (skinless, bloodline-out)
+|-
+|Lumpmeat Meat||pf_lumpmeat||Lumpmeat Meat
+|-
+|Meat (cooked)||pf_meat_cooked||Meat (cooked)
+|-
+|Minced||pf_minced||Minced
+|-
+|Nuggets||pf_nuggets||Nuggets
+|-
+|Popsides||pf_popsided||Popsides
+|-
+|Portions||pf_portions||Portions
+|-
+|Portions (cold smoked)||pf_portions_cs||Portions (cold smoked)
+|-
+|Portions (hot smoked)||pf_portions_hs||Portions (hot smoked)
+|-
+|Portions (skin-on)||pf_portions_sk||Portions (skin-on)
+|-
+|Portions (skin-on, bone-in)||pf_portions_sk_bi||Portions (skin-on, bone-in)
+|-
+|Portions (skin-on, boneless)||pf_portions_sk_bo||Portions (skin-on, boneless)
+|-
+|Portions (skinless)||pf_portions_so||Portions (skinless)
+|-
+|Portions (skinless, bone-in)||pf_portions_so_bi||Portions (skinless, bone-in)
+|-
+|Portions (skinless, boneless)||pf_portions_so_bo||Portions (skinless, boneless)
+|-
+|Raw (IQF EZ-Peel)||pf_raw_IQF_EZ||Raw (IQF EZ-Peel)
+|-
+|Raw (PDTO)||pf_raw_IQF_PDTO||Raw (PDTO)
+|-
+|Raw (PDTL)||pf_raw_PDTL||Raw (PDTL)
+|-
+|Raw Shucked Rings||pf_raw_shucked_rings||Raw Shucked Rings
+|-
+|Rings (CPTO)||pf_rings_CPTO||Rings (CPTO)
+|-
+|Rings (NDL) Roe||pf_rings_NDL_ROE||Rings (NDL) Roe
+|-
+|Roe (kireko mix)||pf_roe_kirekomix||Roe (kireko mix)
+|-
+|Roe (mako)||pf_roe_mako||Roe (mako)
+|-
+|Roe (mizuko mix)||pf_roe_mizuko||Roe (mizuko mix)
+|-
+|Saku Blocks Seared||pf_saku_blocks_seared||Saku Blocks Seared
+|-
+|Sections||pf_sections||Sections
+|-
+|Sliced||pf_sliced||Sliced
+|-
+|Sliced (cooked)||pf_sliced_cooked||Sliced (cooked)
+|-
+|Sliced (cold smoked)||pf_sliced_cs||Sliced (cold smoked)
+|-
+|Split Fillet||pf_split_fillet||Split Fillet
+|-
+|Split Legs Steaks||pf_split_legs_steaks||Split Legs Steaks
+|-
+|Steaks (IQF)||pf_steaks_iqf||Steaks (IQF)
+|-
+|Steaks (skin-on)||pf_steaks_sk||Steaks (skin-on)
+|-
+|Steaks (skinless)||pf_steaks_so||Steaks (skinless)
+|-
+|Steaks (Vacuum Packed)||pf_steaks_vacuum||Steaks (Vacuum Packed)
+|-
+|Steaks (VP) Slips||pf_steaks_vp_slips||Steaks (VP) Slips
+|-
+|Surimi||pf_surimi||Surimi
+|-
+|Tail||pf_tails||Tail
+|-
+|Tails (breaded)||pf_tails_breaded||Tails (breaded)
+|-
+|Tails (butterflied)||pf_tails_butterflied||Tails (butterflied)
+|-
+|Tails (cooked)||pf_tails_cooked||Tails (cooked)
+|-
+|Tails (CPTL)||pf_tails_cptl||Tails (CPTL)
+|-
+|Tails (CPTO)||pf_tails_cptop||Tails (CPTO)
+|-
+|Tails (CQP)||pf_tails_cqp||Tails (CQP)
+|-
+|Tails (EZ-Peel)||pf_tails_ezp||Tails (EZ-Peel)
+|-
+|Tail Meats Tails||pf_tails_meats_tails||Tail Meats Tails
+|-
+|Tails (cooked, NDL)||pf_tails_NDL||Tails (cooked, NDL)
+|-
+|Tails (P&D)||pf_tails_PD||Tails (P&D)
+|-
+|Tails (peeled)||pf_tails_peeled||Tails (peeled)
+|-
+|Tails (PUD)||pf_tails_pud||Tails (PUD)
+|-
+|Tails (raw)||pf_tails_raw||Tails (raw)
+|-
+|Tails (raw, shell-on)||pf_tails_raw_s||Tails (raw, shell-on)
+|-
+|Tails (shell on)||pf_tails_s||Tails (shell on)
+|-
+|Tails (shell off)||pf_tails_so||Tails (shell off)
+|-
+|Tails (split)||pf_tails_split||Tails (split)
+|-
+|Tentacles||pf_tentacles||Tentacles
+|-
+|Tentacles (cooked)||pf_tentacles_cooked||Tentacles (cooked)
+|-
+|Tounges||pf_tounges||Tounges
+|-
+|Trim (cold smoked)||pf_trim_cs||Trim (cold smoked)
+|-
+|Tubes||pf_tubes||Tubes
+|-
+|Tubes & Tentacles||pf_tubes_tentacles||Tubes & Tentacles
+|-
+|Unsliced||pf_unsliced||Unsliced
+|-
+|Unsliced (cold smoked)||pf_unsliced_cs||Unsliced (cold smoked)
+|-
+|Value-Added||pf_value_added||Value-Added
+|-
+|Value-Added (Breaded)||pf_value_added_breaded||Value-Added (Breaded)
+|-
+|Value-Added: Pieces (marinated in wine or cream)||pf_value_added_marinated||Value-Added: Pieces (marinated in wine or cream)
+|-
+|Value-Added (Smoked)||pf_value_added_smoked||Value-Added (Smoked)
+|-
+|VP Retail Bag (shelf-stable)||pf_vp_reatilbag_ss||VP Retail Bag (shelf-stable)
+|-
+|Wheel Cut Whole||pf_wheel_cut_whole||Wheel Cut Whole
+|-
+|Whole||pf_whole||Whole
+|-
+|Whole (Cleaned)||pf_whole_cleaned||Whole (Cleaned)
+|-
+|Whole Cooked||pf_whole_cooked||Whole Cooked
+|-
+|Whole Cooked (split)||pf_whole_cooked_split||Whole Cooked (split)
+|-
+|Whole (Dressed)||pf_whole_dressed||Whole (Dressed)
+|-
+|Whole (gilled, gutted, scaled)||pf_whole_ggs||Whole (gilled, gutted, scaled)
+|-
+|Whole (raw)||pf_whole_raw||Whole (raw)
+|-
+|Whole (Round)||pf_whole_round||Whole (Round)
+|-
+|Whole Steamed||pf_whole_steamed||Whole Steamed
+|-
+|Wings (skin-off, bone-in)||pf_wings_s_b||Wings (skin-off, bone-in)
+|}
