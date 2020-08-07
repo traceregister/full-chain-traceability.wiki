@@ -1,0 +1,12 @@
+{|
+|-
+!Name!!Key!!Description 
+|-
+|Deep Freeze||FM_DF||Deep Freeze 
+|-
+|Flash Freeze||FM_FF||Flash Freeze 
+|-
+|On Ice||FM_OI||On Ice 
+|-
+|Quick Freeze||FM_QF||Quick Freeze 
+|}
