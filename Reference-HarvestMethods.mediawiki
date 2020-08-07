@@ -1,0 +1,12 @@
+{|
+|-
+!Name!!Key!!Description
+|-
+|Draining||urn:traceregister.com:HarvestMethod:Drain||Draining
+|-
+|Net Harvest||urn:traceregister.com:HarvestMethod:NetHarvest||Net Harvest
+|-
+|Other||urn:traceregister.com:HarvestMethod:Other||Other
+|-
+|Pump||urn:traceregister.com:HarvestMethod:Pump||Pump
+|}
