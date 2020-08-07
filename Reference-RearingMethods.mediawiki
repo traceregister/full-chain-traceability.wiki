@@ -1,0 +1,94 @@
+{|
+|-
+!Name!!Key!!Description
+|-
+|Bag culture||urn:traceregister.com:RearingMethod.Bag||Bag culture
+|-
+|Basin catch||urn:traceregister.com:RearingMethod.Basin||Basin catch
+|-
+|Bottom culture||urn:traceregister.com:RearingMethod.Bottom||Bottom culture
+|-
+|Cage, fixed||urn:traceregister.com:RearingMethod.Cage.Fixed||Cage, fixed
+|-
+|Cage, floating||urn:traceregister.com:RearingMethod.Cage.Floating||Cage, floating
+|-
+|Collector||urn:traceregister.com:RearingMethod.Collector||Collector
+|-
+|Collector-Seed||urn:traceregister.com:RearingMethod.Collector.Seed||Collector-Seed
+|-
+|Dam||urn:traceregister.com:RearingMethod.Dam||Dam
+|-
+|Extensive pond||urn:traceregister.com:RearingMethod.Pond.Extensive||Extensive pond
+|-
+|Farming - Integrated||urn:traceregister.com:RearingMethod.Integrated||Farming - Integrated
+|-
+|Freshwater net pen||urn:traceregister.com:RearingMethod.Netpen.Freshwater||Freshwater net pen
+|-
+|Hatchery||urn:traceregister.com:RearingMethod.Hatchery||Hatchery
+|-
+|Indoor flowthrough raceway||urn:traceregister.com:RearingMethod.Raceway.Flowthrough.Indoor||Indoor flowthrough raceway
+|-
+|Indoor flowthrough tank||urn:traceregister.com:RearingMethod.Tank.Flowthrough.Indoor||Indoor flowthrough tank
+|-
+|Indoor recirculating raceway||urn:traceregister.com:RearingMethod.Raceway.Recirc.Indoor||Indoor recirculating raceway
+|-
+|Indoor recirculating tank||urn:traceregister.com:RearingMethod.Tank.Recirc.Indoor||Indoor recirculating tank
+|-
+|Intensive pond||urn:traceregister.com:RearingMethod.Pond.Intensive||Intensive pond
+|-
+|Lagoon||urn:traceregister.com:RearingMethod.Lagoon||Lagoon
+|-
+|Lake||urn:traceregister.com:RearingMethod.Lake||Lake
+|-
+|Longline, culture||urn:traceregister.com:RearingMethod.Longline||Longline, culture
+|-
+|Marine net pen||urn:traceregister.com:RearingMethod.NetPen.Marine||Marine net pen
+|-
+|Mixed culture||urn:traceregister.com:RearingMethod.Mixed||Mixed culture
+|-
+|Off-bottom culture||urn:traceregister.com:RearingMethod.OffBottom||Off-bottom culture
+|-
+|On-bottom culture||urn:traceregister.com:RearingMethod.OnBottom||On-bottom culture
+|-
+|Outdoor flowthrough raceway||urn:traceregister.com:RearingMethod.Raceway.Flowthrough.Outdoor||Outdoor flowthrough raceway
+|-
+|Outdoor flowthrough tank||urn:traceregister.com:RearingMethod.Tank.Flowthrough.Outdoor||Outdoor flowthrough tank
+|-
+|Outdoor recirculating raceway||urn:traceregister.com:RearingMethod.Raceway.Recirc.Outdoor||Outdoor recirculating raceway
+|-
+|Outdoor recirculating tank||urn:traceregister.com:RearingMethod.Tank.Recirc.Outdoor||Outdoor recirculating tank
+|-
+|Paddy (field)||urn:traceregister.com:RearingMethod.Paddy||Paddy (field)
+|-
+|Pen||urn:traceregister.com:RearingMethod.Pen||Pen
+|-
+|Pond, barrage||urn:traceregister.com:RearingMethod.Pond||Pond, barrage
+|-
+|Pond, closed||urn:traceregister.com:RearingMethod.Pond.Closed||Pond, closed
+|-
+|Pond, diversion||urn:traceregister.com:RearingMethod.Pond.Diversion||Pond, diversion
+|-
+|Pond, frequent exchange||urn:traceregister.com:RearingMethod.Pond.FrequentEx||Pond, frequent exchange
+|-
+|Pond, infrequent exchange||urn:traceregister.com:RearingMethod.Pond.InfrequentEx||Pond, infrequent exchange
+|-
+|Raceway (general)||urn:traceregister.com:RearingMethod.Raceway||Raceway (general)
+|-
+|Raft culture||urn:traceregister.com:RearingMethod.Raft||Raft culture
+|-
+|Ranching||urn:traceregister.com:RearingMethod.Ranching||Ranching
+|-
+|Reservoir||urn:traceregister.com:RearingMethod.Reservoir||Reservoir
+|-
+|Semi-extensive pond||urn:traceregister.com:RearingMethod.Pond.SemiExtensive||Semi-extensive pond
+|-
+|Semi-intensive pond||urn:traceregister.com:RearingMethod.Pond.SemiIntensive||Semi-intensive pond
+|-
+|Silo||urn:traceregister.com:RearingMethod.Silo||Silo
+|-
+|Silvoculture||urn:traceregister.com:RearingMethod.Silvoculture||Silvoculture
+|-
+|Stakes||urn:traceregister.com:RearingMethod.Stakes||Stakes
+|-
+|Submersible net pen||urn:traceregister.com:RearingMethod.NetPen.Submersible||Submersible net pen
+|}
