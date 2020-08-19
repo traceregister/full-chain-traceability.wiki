@@ -1,3 +1,5 @@
+The following list is a good sample of Species. For a more complete list, please <a href="https://www.traceregister.com/referencedata/">download</a> our Reference Data excel file.
+
 {|
 |-
 !ScientificName!!Synonyms!!Alpha3Code!!Description!!MarketNames!!EnglishName
