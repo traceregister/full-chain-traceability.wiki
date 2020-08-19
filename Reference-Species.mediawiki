@@ -1,4 +1,4 @@
-For a more complete list, please <a href="https://www.traceregister.com/referencedata/">download</a> the ReferenceData.xlsx.
+The following data is a sample of what can be provided. For a more complete list, please <a href="https://www.traceregister.com/referencedata/">download</a> the linked ReferenceData.xlsx.
 
 {|
 |-
