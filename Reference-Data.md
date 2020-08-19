@@ -1,4 +1,4 @@
-#### Please view the following pages or download the following [excel file](https://www.traceregister.com/referencedata/) to view sample reference data.
+#### Please view the following pages or download the following [excel file](https://www.traceregister.com/referencedata/) to view reference data.
 
 * [AttachmentTypes](https://github.com/traceregister/full-chain-traceability/wiki/Reference-AttachmentTypes)
 * [CertificateTypes](https://github.com/traceregister/full-chain-traceability/wiki/Reference-CertificateTypes)
