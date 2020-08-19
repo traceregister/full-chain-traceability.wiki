@@ -1,4 +1,4 @@
-The following list is a good sample of Species. For a more complete list, please <a href="https://www.traceregister.com/referencedata/">download</a> our Reference Data excel file.
+For a more complete list, please <a href="https://www.traceregister.com/referencedata/">download</a> the ReferenceData.xlsx.
 
 {|
 |-
