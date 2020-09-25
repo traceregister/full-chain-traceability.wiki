@@ -1,6 +1,6 @@
 ## TR FCT Wiki
 
-##### [**WELCOME**](https://github.com/traceregister/full-chain-traceability/wiki)<br> &nbsp; [Plans & Pricing](https://www.traceregister.com/solutions/)
+##### [**WELCOME**](https://github.com/traceregister/full-chain-traceability/wiki)<br> &nbsp; [TR5 Overview](https://www.traceregister.com/tr5-overview/)<br> &nbsp; [Other Services](https://www.traceregister.com/products/services/)
 
 ##### [**IMPLEMENTATION GUIDE**](https://github.com/traceregister/full-chain-traceability/wiki/Implementation-Guide)<br>&nbsp; [Introduction](https://github.com/traceregister/full-chain-traceability/wiki/Implementation-Guide#introduction)<br> &nbsp; [Determine CTEs](https://github.com/traceregister/full-chain-traceability/wiki/Implementation-Guide#determine-necessary-ctes)<br> &nbsp; [Master Data](https://github.com/traceregister/full-chain-traceability/wiki/Implementation-Guide#master-data)<br> &nbsp; [Processor Implementation](https://github.com/traceregister/full-chain-traceability/wiki/Implementation-Guide#processor-implementation)
 
