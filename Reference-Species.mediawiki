@@ -1,4 +1,4 @@
-The following is a sample of what species data can be provided. For a complete list, please download the linked <a href="https://www.traceregister.com/referencedata/">Reference Data</a> document and find the 'species' tab at bottom.
+The following is a sample of what species data can be provided. For a complete list, please download the linked <a href="https://www.traceregister.com/files/tr5_reference_data.xlsx">Reference Data</a> document and find the 'species' tab at bottom.
 
 {|
 |-
