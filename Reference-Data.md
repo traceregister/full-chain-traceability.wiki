@@ -1,4 +1,4 @@
-#### View the following pages or download the complete [Reference Data](https://www.traceregister.com/referencedata/) in excel format.
+#### View the following pages or [download](https://www.traceregister.com/files/tr5_reference_data.xlsx) the complete Reference Data in [excel format](https://www.traceregister.com/files/tr5_reference_data.xlsx).
 
 * [AttachmentTypes](https://github.com/traceregister/full-chain-traceability/wiki/Reference-AttachmentTypes)
 * [CertificateTypes](https://github.com/traceregister/full-chain-traceability/wiki/Reference-CertificateTypes)
